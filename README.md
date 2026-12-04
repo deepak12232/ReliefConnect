@@ -2,7 +2,7 @@
 
 ResQNet is a full-stack MERN disaster and emergency management platform built to coordinate real-time emergency alerts, rescue operations, shelter management, volunteer task assignments, and relief donations.
 
-> **Live Demo:** _Coming Soon (Deployment in progress)_
+> **Live Demo:** [https://res-qnet-omega.vercel.app](https://res-qnet-omega.vercel.app)
 
 ---
 
@@ -34,6 +34,14 @@ ResQNet is a full-stack MERN disaster and emergency management platform built to
 
 ---
 
+## Deployment
+
+- **Frontend:** Hosted on **Vercel** (`https://res-qnet-omega.vercel.app`) from `resqnet-client` with `VITE_API_URL` configured.
+- **Backend API & Real-Time Server:** Hosted on **Render** (`resqnet-api`) with `PORT`, `MONGO_URI`, `JWT_SECRET`, and `FRONTEND_URL` (CORS) configured.
+- **Database:** Cloud-hosted **MongoDB Atlas** (`Cluster0`).
+
+---
+
 ## Project Structure
 
 ```text
@@ -50,4 +58,4 @@ ResQnet/
 │   ├── models/            # Mongoose schemas (User, Incident, Alert, Responder, Shelter, Task)
 │   ├── routes/            # RESTful API endpoints
 │   └── utils/             # Auth middleware, role checks, error handling, mail utilities
-└── render.yaml            # Backend deployment configuration
+└── render.yaml            # Backend deployment configurations
