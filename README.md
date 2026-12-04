@@ -1,34 +1,53 @@
-# ResQNet – Disaster Management System
+# ResQNet – Emergency Response & Rescue Management Platform
 
-ResQNet is a full-stack web application designed to assist in disaster management by connecting users with shelters, resources, and emergency support.
+ResQNet is a full-stack MERN disaster and emergency management platform built to coordinate real-time emergency alerts, rescue operations, shelter management, volunteer task assignments, and relief donations.
 
-## Features
-- User authentication
-- Shelter listing and search
-- Disaster-related resource management
-- Real-time data handling
-- Interactive frontend UI
+> **Live Demo:** _Coming Soon (Deployment in progress)_
+
+---
+
+## Key Features
+
+- **Role-Based Access Control (RBAC):** Dedicated dashboards and permissions for Citizens, Volunteers, Responders, and Admins.
+- **Real-Time Emergency Alerts:** Instant emergency reporting and live alert broadcasting powered by Socket.io.
+- **Shelter & Hospital Directory:** Searchable listings and management tools for nearby emergency shelters and medical facilities.
+- **Volunteer & Responder Coordination:** Task creation, assignment, and status tracking for ground-level rescue teams.
+- **Disaster Relief & Donations:** Integrated Razorpay payment gateway for monetary donations alongside supply donation tracking.
+- **Community Forum & Weather Updates:** Interactive community threads for ground updates and integrated weather monitoring widgets.
+
+---
 
 ## Tech Stack
-### Frontend
-- React
-- Vite
-- Bootstrap
-- Axios
 
-### Backend
-- Node.js
-- Express.js
-- MongoDB
+### Frontend (`resqnet-client`)
+- **Framework:** React (Vite)
+- **State Management:** Redux Toolkit
+- **Styling:** Tailwind CSS
+- **Real-Time & Auth:** Socket.io Client, Firebase
+- **HTTP Client:** Axios
+
+### Backend (`resqnet-api`)
+- **Runtime & Framework:** Node.js, Express.js
+- **Database:** MongoDB (Mongoose)
+- **Authentication:** JWT (JSON Web Tokens) & Bcrypt
+- **Payments & Real-Time:** Razorpay API, Socket.io, Nodemailer
+
+---
 
 ## Project Structure
-- resqnet-client → Frontend
-- resqnet-api → Backend
 
-## How to Run Locally
-
-### Backend
-```bash
-cd resqnet-api
-npm install
-npm start
+```text
+ResQnet/
+├── resqnet-client/        # React + Vite frontend application
+│   ├── src/
+│   │   ├── api/           # Axios API service configuration
+│   │   ├── components/    # Reusable UI components (Alerts, Shelters, Volunteer tasks)
+│   │   ├── context/       # Socket.io real-time context
+│   │   ├── pages/         # Role-based dashboards and application views
+│   │   └── redux/         # Redux store and user slices
+├── resqnet-api/           # Node.js + Express backend server
+│   ├── controllers/       # Business logic for alerts, incidents, shelters, donations
+│   ├── models/            # Mongoose schemas (User, Incident, Alert, Responder, Shelter, Task)
+│   ├── routes/            # RESTful API endpoints
+│   └── utils/             # Auth middleware, role checks, error handling, mail utilities
+└── render.yaml            # Backend deployment configuration
