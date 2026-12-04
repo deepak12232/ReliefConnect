@@ -37,7 +37,7 @@ ResQNet is a full-stack MERN disaster and emergency management platform built to
 ## Deployment
 
 - **Frontend:** Hosted on **Vercel** (`https://res-qnet-omega.vercel.app`) from `resqnet-client` with `VITE_API_URL` configured.
-- **Backend API & Real-Time Server:** Hosted on **Render** (`resqnet-api`) with `PORT`, `MONGO_URI`, `JWT_SECRET`, and `FRONTEND_URL` (CORS) configured.
+- **Backend API & Real-Time Server:** Hosted on **Render** (https://resqnet-api-ijkk.onrender.com) with `PORT`, `MONGO_URI`, `JWT_SECRET`, and `FRONTEND_URL` (CORS) configured.
 - **Database:** Cloud-hosted **MongoDB Atlas** (`Cluster0`).
 
 ---
