@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: resqnet-api
+    env: node
+    plan: starter
+    rootDir: resqnet-api
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
