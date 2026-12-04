@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResQNet – Emergency Response & Rescue Management Platform
 
 ResQNet is a full-stack MERN disaster and emergency management platform built to coordinate real-time emergency alerts, rescue operations, shelter management, volunteer task assignments, and relief donations.
@@ -59,3 +60,7 @@ ResQnet/
 │   ├── routes/            # RESTful API endpoints
 │   └── utils/             # Auth middleware, role checks, error handling, mail utilities
 └── render.yaml            # Backend deployment configurations
+=======
+# ReliefConnect
+Full-stack disaster response and relief coordination platform
+>>>>>>> 53c7cfda9a90b06346abc91d8426ef1228f7cd7b
